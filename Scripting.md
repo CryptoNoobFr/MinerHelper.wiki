@@ -68,5 +68,79 @@ Un script pour MinerHelper ressemblera de base à cela:
 
 `end`
 
+## Exemple de script ##
+
+Le script ci-dessous permet d'alterner le minage entre plusieurs coins toutes les heures:
 
 
+```lua
+
+
+--
+-- Script qui switch de coin toutes les heures
+--
+
+-- Déclaration d'un tableau qui contiendras les divers informations
+coinsList = {}
+
+-- Ici on déclare une variable qui vas nous permettre de savoir
+-- sur quel coin on est actuellement
+-- Je met la valeur à -1 pour indiqué a du code que l'on verra plus bas
+-- que la variable n'a pas encore été utilisée
+currentCoin = -1
+
+-- Ici je déclare une variable qui me permettra plus bas d'indiqué
+-- Le nombre de coin que j'ai ajouté
+totalCoins = 0
+
+-- Fonction appelée au chargement du script:
+function OnLoad()
+	
+	-- Iici j'ajoute un premier coin
+	-- Les noms doivent être ceux des wallets correspondant
+	coinsList[0] = "SCRIV"
+	
+	-- Puis un second
+	coinsList[1] = "SCRIV"
+	
+	-- Ici j'indique que j'ai 2 coins de stockés
+	totalCoins = 2
+
+end
+
+-- ici je déclare une variable qui vas me permettre de vérifier le temps écoulé
+currentMinute = 0
+
+-- Fonction appelée toutes les X minutes (10 minutes par défaut)
+function OnLoop()
+
+	currentMinute = currentMinute + 10
+	
+	if(currentMinute == 60)
+		-- Ici si currentMinute vaut 60 c'est qu'une heure viens de s'écouler depuis le dernier décompte
+		-- ou le cas échéant depuis le chargement du script
+		
+		-- On commence donc à ré-initialisé ce compteur pour le prochain cout:
+		currentMinute = 0
+		
+		-- Maintenant on vas écrire le code qui vas nous permettre de changer de coin
+		
+		-- On ajoute 1 à currentCoin pour aller au coin suivant
+		currentCoin = currentCoin + 1
+		
+		-- Ici on vérifie que le currentCoin ne soit pas en dehors des limites
+		-- afin de ne pas utilisé un numéro de notre tableau qui n'existerais pas
+		-- C'est à dire ne pas utilisé le coin numéro 3 alors qu'on a que 2 coin par exemple
+		if currentCoin > totalCoins then
+			-- Si je dépasse le nombre total de coins alors je ré-initialise à 0 soit au premier coin
+			currentCoin = 0
+		end
+		
+		-- Maintenant je lance donc le mining sur le coin sélectionner:
+		startMining(coinsList[currentCoin])
+	end
+end
+
+
+
+```
