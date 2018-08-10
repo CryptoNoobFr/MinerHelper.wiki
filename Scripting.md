@@ -59,14 +59,15 @@ Un script pour MinerHelper doit absolument comporter les 2 fonctions suivants:
 
 Un script pour MinerHelper ressemblera de base à cela:
 
+```lua
+function OnLoad()
 
-`function OnLoad()`
+end
 
-`end`
+function OnLoop()
 
-`function OnLoop()`
-
-`end`
+end
+```
 
 ## Exemple de script ##
 
