@@ -117,7 +117,7 @@ function OnLoop()
 
 	currentMinute = currentMinute + 10
 	
-	if(currentMinute == 60)
+	if currentMinute == 60 then
 		-- Ici si currentMinute vaut 60 c'est qu'une heure viens de s'écouler depuis le dernier décompte
 		-- ou le cas échéant depuis le chargement du script
 		
