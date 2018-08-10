@@ -107,6 +107,9 @@ function OnLoad()
 	-- Ici j'indique que j'ai 2 coins de stockés
 	totalCoins = 2
 
+	-- débuter le minage du premier coin:
+	currentCoin = 0
+	startMining(coinsList[currentCoin])
 end
 
 -- ici je déclare une variable qui vas me permettre de vérifier le temps écoulé
