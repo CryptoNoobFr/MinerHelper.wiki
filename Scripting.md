@@ -42,6 +42,8 @@ Pour en savoir plus sur le langage LUA rendez vous sur le site officiel de ce de
 - getTimeStamp()
 > La fonction getTimeStamp() permet tout simplement de connaître le timestamp actuel.
 
+- getLoopInterval()
+> La fonction getLoopInterval() renvoie le nombre de minutes entre chaque appel des fonctions OnLoop() des scripts
 
 ## Notes concernant les pool ##
 
