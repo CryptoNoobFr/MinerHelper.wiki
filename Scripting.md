@@ -102,7 +102,7 @@ function OnLoad()
 	coinsList[0] = "SCRIV"
 	
 	-- Puis un second
-	coinsList[1] = "SCRIV"
+	coinsList[1] = "NSHC"
 	
 	-- Ici j'indique que j'ai 2 coins de stockés
 	totalCoins = 2
