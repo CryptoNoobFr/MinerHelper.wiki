@@ -20,12 +20,32 @@ Pour en savoir plus sur le langage LUA rendez vous sur le site officiel de ce de
 >
 > Exemple: pop("Bonjour !")
 
+- popYesNo()
+> La fonction popYesNo() permet d'afficher un message popup attendant une réponse (Oui ou Non) de l'utilisateur, elle prend le message en paramètres, et renvoie true (si l'utilisateur click sur "Oui") et renvoie false (l'utilisateur click sur "Non")
+>
+> Ex: mavariable = popYesNo("Vous vous continuer ?")
+
+- popAsk()
+> La fonction popAsk() permet d'afficher un message popup permettant de demander une information quelconque à l'utilisateur, prend en paramètre le message, renvoie un string contenant ce que l'utilisateur aura renseigné
+>
+> Ex: mavariable = popAsk("Quel est votre nom ?")
+
 - startMining()
 > La fonction startMining() vous permet de lancer le mining d'un coin et prend en paramètre le nom du wallet que vous souhaitez utilisé
 >
 > Exemple: startMining("SCRIV")
 >
 > Note: Il faut que le wallet existe sinon il ne se passera rien.
+
+- stopMining()
+> La fonction stopMining() permet d'arrêter le mining en cours
+>
+> Ex: stopMining()
+
+- getWalletList()
+> La fonction getWalletList() permet d'obtenir la liste des wallets de MinerHelper, retourné sous tableaux de string
+>
+> Ex: mavariable = getWalletList()
 
 - addCoinToSwitch()
 > La fonction addCoinToSwitch() permet d'ajouter un coin à une liste de coin qui sera utilisé par la fonction autoSwitch(), la fonction addCoinToSwitch() prend 2 paramètres qui sont:
@@ -37,7 +57,6 @@ Pour en savoir plus sur le langage LUA rendez vous sur le site officiel de ce de
 > La fonction autoSwitch() vas vérifier la difficulté de tous les coins ajouté à la liste via la fonction addCoinToSwitch() et lancer le mining sur le coin qui possède la difficulté la plus basse. La fonction prend en paramètre une adresse de pool sur lequel allé récupérer la difficulté des coin
 >
 > Exemple: autoSwitch("onepool.fr")
-
 
 - getTimeStamp()
 > La fonction getTimeStamp() permet tout simplement de connaître le timestamp actuel.
@@ -58,6 +77,17 @@ Un script pour MinerHelper doit absolument comporter les 2 fonctions suivants:
 
 - OnLoop()
 > La fonction OnLoop() sera appelée toutes les X minutes (10 minutes par défaut)
+
+- OnMiningStarted()
+> La fonction OnMiningStarted() est appelée lorsqu'un utilisateur ou un script démarre le mining
+
+- OnMiningStopped()
+> La fonction OnMiningStopped() est appelée lorsqu'un utilisateur ou script stop le mining en cours
+
+- OnSwitch()
+> La fonction OnSwitch()est appelée lorsque l'utilisateur click sur l'un des boutons du switch rapide
+
+
 
 Un script pour MinerHelper ressemblera de base à cela:
 
