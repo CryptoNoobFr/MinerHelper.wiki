@@ -4,7 +4,7 @@ Pour créer un nouveau lieu pour le téléchargement des soft de mining tout ce 
 
 - Dans ce répertoire créer un fichier minerslist.txt
 
-- Créer les fichiers .ini des soft de mining que vous souhaitez proposés (voir comment faire ici: https://github.com/CryptoNoobFr/MinerHelper/blob/master/addminingsoft
+- Créer les fichiers .ini des soft de mining que vous souhaitez proposés (voir comment faire ici: https://github.com/CryptoNoobFr/MinerHelper/wiki/AddMiningSoft
 
 - Maintenant dans minerslist.txt ajouter tous les noms de vos fichiers ini (sans l'extension .ini)
 
