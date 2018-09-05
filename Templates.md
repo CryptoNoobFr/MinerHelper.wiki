@@ -26,6 +26,7 @@ newwallet.html C'est la page qui vous permet de créer un nouveau wallet depuis 
 gputemp.html C'est la page qui vous indique la température de vos GPUs<br/>
 auth.html C'est la page qui vous permet de vous identifier
 
+<hr>
 
 A partir de la version 1.9.5b de MinerHelper un système de screenshot automatique a été ajouté, pour l'utiliser il vous faudra d'abord activer l'option via l'onglet "configuration", une fois l'activation fait, vous pourrez créer une nouvelle page de template ou en modifier une, et y insérer le code suivante:
 
