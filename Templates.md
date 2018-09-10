@@ -30,6 +30,6 @@ auth.html C'est la page qui vous permet de vous identifier
 
 A partir de la version 1.9.5b de MinerHelper un système de screenshot automatique a été ajouté, pour l'utiliser il vous faudra d'abord activer l'option via l'onglet "configuration", une fois l'activation fait, vous pourrez créer une nouvelle page de template ou en modifier une, et y insérer le code suivante:
 
-&lt;img src="mining.bmp"/&gt;
+&lt;img src="/takescreenshot"/&gt;
 
 Afin d'afficher la capture d'écran sur votre page, un simple rafraichissement de la page suffit à prendre une nouvelle capture d'écran.
