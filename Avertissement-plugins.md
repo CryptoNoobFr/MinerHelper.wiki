@@ -8,7 +8,7 @@ Cependant il faut faire attention car les plugins on un accès complet à MinerH
 C'est pour quoi avant de télécharger un plugin pour MinerHelper vérifier bien que vous êtes sur un des sites de la communauté CryptoNoob, dont voici la liste:
 
 - cryptonoob.fr
-- github.com/CryptoNoobFr/ (pour github.com vérifier qu'il y a bien CryptoNoobFr dans l'adresse !)
+- github.com/CryptoNoobFr/
 
 
 
