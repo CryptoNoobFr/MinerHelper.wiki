@@ -1,3 +1,6 @@
+**ATTENTION !** Depuis la nouvelle intégration des softs de mining apparu en version 2.1.0b certains nouveaux soft de mining que vous tenterez d'ajouter peuvent ne pas s'intégrer correctement dans MinerHelper, si tel était le cas n'hésitez pas à passé sur le discord pour le signalé en indiquant le nom du soft de mining sa version et le lien de téléchargement !
+<hr>
+
 Ajouter un nouveau soft de mining à MinerHelper:
 
 1 - Dans le répertoire miners/ créer un nouveau répertoire du nom du miner (ou du nom que vous souhaitez) du soft que vous souhaitez ajouter
