@@ -150,6 +150,7 @@ currentMinute = 0
 -- Fonction appelée toutes les X minutes (10 minutes par défaut)
 function OnLoop()
 
+        --ici j'ajoute 10 à currentMinute car l'interval par défaut de OnLoop() est de 10 minutes
 	currentMinute = currentMinute + 10
 	
 	if currentMinute == 60 then
