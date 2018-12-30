@@ -1,0 +1,52 @@
+**Sur cette page vous trouverez la liste complète des fonctions** _(Listée sur la version 2.4.6b)_
+<br/>
+
+```
+OnLoad()			- Fonction appelée lors du chargement du script [doit obligatoirement être présente]
+OnLoop()			- Fonction appelée toutes les X minutes (toutes les 10min par défaut) [doit obligatoirement être présente]
+
+
+getLoopInterval()	- Renvoie l'interval auquel OnLoop() est appelée
+getTimeStamp()		- Renvoie le timestamp actuel
+
+getGPUType()		- Renvoie le type de GPU (AMD,NVIDIA ou BOTH) utiliser par l'utilisateur
+
+getLang()			- Renvoie quelle langue est configurer pour MinerHelper
+getLangStr()		- Permet de récupérer une traduction dans un fichier de langue accompagnant le script, prend en paramètre le nom du fichier de langue (ex: fr) et le tag
+formatString()		- Permet de formaté une chaîne de caractères contenant des variables [utile pour getLangStr()]
+
+download()			- Permet de télécharger un fichier, prend en paramètre l'adresse de téléchargement [nécessite que l'option ait été activée dans les options de MinerHelper]
+unzip()				- Permet d'extraire un fichier zip, prend en paramètre l'emplacement du fichier zip [nécessite que l'option ait été activée dans les options de MinerHelper]
+
+
+OnWalletBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de wallet
+OnPoolBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de pool
+OnPortBoxClick()	- Appelée lors du click sur le champs de saisie du port du pool
+OnMailBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse mail
+OnPassBoxClick()	- Appelée lors du click sur le champs de saisie du mot de passe
+OnAlgoBoxClick()	- Appelée lors du click sur la liste de sélection d'algorithme
+OnMinerBoxClick()	- Appelée lors du click sur la liste de sélection de miners
+OnDiffBoxClick()	- Appelée lors du click sur le champs de saisie de difficulté
+OnParamBoxClick()	- Appelée lors du click sur le champs de saisie des paramètres additionnels
+
+
+OnMinerStarted()	- Fonction appelée lorsqu'un minage commence
+OnMinerStoped()		- Fonction appelée lorsqu'un minage s'arrête
+
+
+getWalletList()		- Renvoie la liste des wallets de l'utilisateur
+startMining()		- Permet de démarrer un mining, prend en paramètre le nom du wallet à utiliser
+stopMining()		- Arrête le mining en cours (si un mining est en cours)
+
+
+getCoinDiff()		- Permet d'obtenir la difficulté d'un coin, prend une adresse de pool et un coin en paramètre [Nécessite un pool compatible (yiimp avec explorateurs de blocks), ex: onepool.fr]
+addCoinToSwitch()	- Permet d'ajouter un coin à une liste de switch, prend en paramètre le nom abrégé du coin et le nom du wallet à utiliser pour ce coin
+OnSwitch()			- Fonction appelée lors du click sur un des boutons du siwtch rapide, reçois en paramètres le nom du wallet utilisé
+autoSwitch()		- Cette fonction vas vérifier les difficulté des coins ajouté avec la fonction addCoinToSwitch() et démarrer le mining du coin avec la difficulté la moins élevée, prend en paramètre une adresse de pool compatible [voir getCoinDiff()]
+
+
+pop()				- Permet d'afficher un message à l'écran, prend en paramètre le message à afficher
+popYesNo()			- Permet d'afficher un message à l'écran avec un bouton "Yes" et un bouton "No", prend en paramètre le message, renvoie true pour "yes" et false pour "no"
+popAsk()			- Permet d'afficher un message à l'écran et demande une info à l'utilisateur, prend en paramètre le message, renvoie l'info renseigner par l'utilisateur (string)
+
+```
