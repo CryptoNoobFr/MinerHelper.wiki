@@ -30,6 +30,8 @@ Ensuite il faut renseigner votre adresse mail c'est elle qui servira pour l'auth
 
 Et enfin pour finir choisissez un mot de passe (ne mettez pas juste "x", choisissez un VRAI mot de passe)
 
+NOTE: Pour le mot de passe il faut éviter d'utiliser les caractères < ou > sinon cela pose des problèmes pour le bon fonctionner du miner.
+
 
 7 - Une fois l'adresse de pool, le port de pool, l'adresse mail et le password sont renseignés, choisissez "ggm" dans la liste des soft de mining.
 
