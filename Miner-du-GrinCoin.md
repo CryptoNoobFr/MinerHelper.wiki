@@ -2,6 +2,8 @@ Il vous faut au minimum la version 2.7.6b de Miner Helper, et miner du Grin coin
 
 Voici la procédure pour miner du Grin coin avec Miner Helper:
 
+0 - Télécharger et installer le .NET Core 2: https://dotnet.microsoft.com/download/thank-you/dotnet-runtime-2.2.1-windows-x64-installer
+
 1 - Télécharger ce fichier: http://minerhelper.cryptonoob.fr/miners/ggm.zip
 
 2 - Il faut extraire le fichier ggm.zip dans le répertoire miners/ de Miner Helper
