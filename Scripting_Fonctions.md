@@ -6,8 +6,19 @@ OnLoad()			- Fonction appelée lors du chargement du script [doit obligatoiremen
 OnLoop()			- Fonction appelée toutes les X minutes (toutes les 10min par défaut) [doit obligatoirement être présente]
 
 
+getVersion()		- Renvoie la version de Miner Helper
+
 getLoopInterval()	- Renvoie l'interval auquel OnLoop() est appelée
 getTimeStamp()		- Renvoie le timestamp actuel
+
+getDay()			- Renvoie le jour actuel (Ex: pour le 11 janvier renverra: 11)
+getMonth()			- Renvoie le mois actuel (Ex: 1 pour janvier)
+getYear()			- Renvoie l'année actuel
+
+getHour()			- Renvoie l'heure actuelle
+getMinute()			- Renvoie les minutes actuelles
+getSecond()			- Renvoie les secondes actuelles
+
 
 getGPUType()		- Renvoie le type de GPU (AMD,NVIDIA ou BOTH) utiliser par l'utilisateur
 
@@ -21,6 +32,7 @@ unzip()				- Permet d'extraire un fichier zip, prend en paramètre l'emplacement
 
 OnWalletBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de wallet
 OnPoolBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de pool
+OnProtoBoxClick()	- Appelée lors du click sur la liste de sélection du protocole de pool
 OnPortBoxClick()	- Appelée lors du click sur le champs de saisie du port du pool
 OnMailBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse mail
 OnPassBoxClick()	- Appelée lors du click sur le champs de saisie du mot de passe
