@@ -17,13 +17,13 @@ Voici la procédure pour miner du Grin coin avec Miner Helper:
 6 - On vas maintenant renseigner les champs nécessaire au minage de Grin coin, pour cela on vas commencer par le server de pool:
 
 ```
-us-east.stratum.grinmint.com
+eu-west-stratum.grinmint.com
 ```
 
 Puis le port du server pool:
 
 ```
-23416
+4416
 ```
 
 Ensuite il faut renseigner votre adresse mail c'est elle qui servira pour l'authentification sur le pool de mining.
