@@ -1,3 +1,7 @@
+**NOTE: N'est plus possible (pour le moment) avec Miner Helper version 3.xb**
+<br/><br/>
+
+
 Il vous faut au minimum la version 2.7.6b de Miner Helper, et miner du Grin coin avec reste EXPERIMENTAL !
 
 Voici la procédure pour miner du Grin coin avec Miner Helper:
