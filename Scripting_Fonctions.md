@@ -34,7 +34,6 @@ OnWalletBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse
 OnPoolBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de pool
 OnProtoBoxClick()	- Appelée lors du click sur la liste de sélection du protocole de pool
 OnPortBoxClick()	- Appelée lors du click sur le champs de saisie du port du pool
-OnMailBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse mail
 OnPassBoxClick()	- Appelée lors du click sur le champs de saisie du mot de passe
 OnAlgoBoxClick()	- Appelée lors du click sur la liste de sélection d'algorithme
 OnMinerBoxClick()	- Appelée lors du click sur la liste de sélection de miners
@@ -45,6 +44,12 @@ OnParamBoxClick()	- Appelée lors du click sur le champs de saisie des paramètr
 OnMinerStarted()	- Fonction appelée lorsqu'un minage commence
 OnMinerStoped()		- Fonction appelée lorsqu'un minage s'arrête
 
+
+getMinersForAlgo()	- Renvoie un tableau des soft de mining gérant l'algorithem donner en paramètres [les soft sont uniquement ceux qui sont compatible avec le type de GPU configurer par l'utilisateur]
+
+
+createWallet()		- Permet de créer un nouveau wallet prend les argumens suivant: nom de wallet, addresse du wallet, protocole de pool, port du pool, mot de passe du pool, miner, algo, itensité, difficulté, et en dernier un tableau contenant les paramètres additionnels
+					Renvoie True si la création du wallet réussi et False le cas échéant
 
 getWalletList()		- Renvoie la liste des wallets de l'utilisateur
 startMining()		- Permet de démarrer un mining, prend en paramètre le nom du wallet à utiliser
