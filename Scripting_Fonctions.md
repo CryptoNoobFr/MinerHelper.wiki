@@ -30,15 +30,16 @@ download()			- Permet de télécharger un fichier, prend en paramètre l'adresse
 unzip()				- Permet d'extraire un fichier zip, prend en paramètre l'emplacement du fichier zip [nécessite que l'option ait été activée dans les options de MinerHelper]
 
 
-OnWalletBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de wallet
-OnPoolBoxClick()	- Appelée lors du click sur le champs de saisie de l'adresse de pool
-OnProtoBoxClick()	- Appelée lors du click sur la liste de sélection du protocole de pool
-OnPortBoxClick()	- Appelée lors du click sur le champs de saisie du port du pool
-OnPassBoxClick()	- Appelée lors du click sur le champs de saisie du mot de passe
-OnAlgoBoxClick()	- Appelée lors du click sur la liste de sélection d'algorithme
-OnMinerBoxClick()	- Appelée lors du click sur la liste de sélection de miners
-OnDiffBoxClick()	- Appelée lors du click sur le champs de saisie de difficulté
-OnParamBoxClick()	- Appelée lors du click sur le champs de saisie des paramètres additionnels
+OnWalletBoxClick()		- Appelée lors du click sur le champs de saisie de l'adresse de wallet
+OnPoolBoxClick()		- Appelée lors du click sur le champs de saisie de l'adresse de pool
+OnProtoBoxClick()		- Appelée lors du click sur la liste de sélection du protocole de pool
+OnPortBoxClick()		- Appelée lors du click sur le champs de saisie du port du pool
+OnPassBoxClick()		- Appelée lors du click sur le champs de saisie du mot de passe
+OnAlgoBoxClick()		- Appelée lors du click sur la liste de sélection d'algorithme
+OnMinerBoxClick()		- Appelée lors du click sur la liste de sélection de miners
+OnDiffBoxClick()		- Appelée lors du click sur le champs de saisie de difficulté
+OnParamBoxClick()		- Appelée lors du click sur le champs de saisie des paramètres additionnels
+OnIntensityBoxClick()	- Appelée lors du click sur la sélection de l'intensité
 
 
 OnMinerStarted()	- Fonction appelée lorsqu'un minage commence
@@ -57,6 +58,7 @@ stopMining()		- Arrête le mining en cours (si un mining est en cours)
 
 
 getCoinDiff()		- Permet d'obtenir la difficulté d'un coin, prend une adresse de pool et un coin en paramètre [Nécessite un pool compatible (yiimp avec explorateurs de blocks), ex: onepool.fr]
+getCoinValue()		- Permet de récupérer la valeur d'un coin en dollars, prend en paramètre le nom du coin (ex: bitcoin) et renvoie la valeur en dollar du coin ou -1 le cas échéant
 addCoinToSwitch()	- Permet d'ajouter un coin à une liste de switch, prend en paramètre le nom abrégé du coin et le nom du wallet à utiliser pour ce coin
 OnSwitch()			- Fonction appelée lors du click sur un des boutons du siwtch rapide, reçois en paramètres le nom du wallet utilisé
 autoSwitch()		- Cette fonction vas vérifier les difficulté des coins ajouté avec la fonction addCoinToSwitch() et démarrer le mining du coin avec la difficulté la moins élevée, prend en paramètre une adresse de pool compatible [voir getCoinDiff()]
