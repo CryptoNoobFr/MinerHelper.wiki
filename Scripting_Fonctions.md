@@ -42,12 +42,26 @@ OnParamBoxClick()		- Appelée lors du click sur le champs de saisie des paramèt
 OnIntensityBoxClick()	- Appelée lors du click sur la sélection de l'intensité
 
 
+
+setWalletBox()			- Permet de définir l'adresse de wallet dans le champs de saisie correspondant
+setProtoBox()			- Permet de définir le protocole dans le champs de saisie
+setPoolBox()			- Permet de définir l'adresse du server de pool dans le champs de saisie
+setPortBox()			- Permet de définir le port du server de pool dans le champs saisie
+setPassBox()			- Permet de définir le mot de passe dans le champs de saisie
+setAlgoBox()			- Permet de définir le choix de l'algo dans la liste de sélection
+setMinerBox()			- Permet de définir le choix du miner dans la liste de sélection
+setMailBox()			- Permet de définir l'adresse mail dans le champs de saisie (onglet configuration)
+setWorkerBox()			- Permet de définir le nom du worker dans le champs de saisie (onglet configuration)
+setLoginBox()			- Permet de définir le login dans le champs de saisie (onglet configuration)
+
+switchTab()				- Permet de changer d'onglet sur Miner Helper, prend en paramètre le numéro de l'onglet (ex: switchTab(0) pour l'onglet de gestion de de wallets)
+
 OnMinerStarted()	- Fonction appelée lorsqu'un minage commence
 OnMinerStoped()		- Fonction appelée lorsqu'un minage s'arrête
 
 
 getMinersForAlgo()	- Renvoie un tableau des soft de mining gérant l'algorithem donner en paramètres [les soft sont uniquement ceux qui sont compatible avec le type de GPU configurer par l'utilisateur]
-
+getPoolListbyAlgo() - Renvoie une liste de pool sous le format pool:port pour l'algo donné en paramètre
 
 createWallet()		- Permet de créer un nouveau wallet prend les argumens suivant: nom de wallet, addresse du wallet, protocole de pool, port du pool, mot de passe du pool, miner, algo, itensité, difficulté, et en dernier un tableau contenant les paramètres additionnels
 					Renvoie True si la création du wallet réussi et False le cas échéant
