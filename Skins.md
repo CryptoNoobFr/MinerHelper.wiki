@@ -19,6 +19,11 @@ POOLLIST_IMG=pool2.png
 MINER_IMG=miner_output.png
 MHCONF_IMG=mh_config.png
 CLOSE_IMG=close.png
+CONF_BASE=mh_config.png
+CONF_RC=rc.png
+CONF_SCPT=scripts.png
+CONF_PLUG=plugins.png
+CONF_ADV=advanced.png
 ```
 
 Pour créer un skin il faut aller dans le répertoire skins/ de MinerHelper, créer un nouveau dossier du nom du futur skin, par exemple "monskin", dans ce nouveau dossier créer un fichier du nom du futur skin donc ici pour l'exemple ça sera "monskin.txt" et dans ce fichier y mettre les mêmes informations que l'on trouve dans le skin par défaut.
@@ -42,6 +47,14 @@ POOLLIST_IMG - Image d'accès à la liste des pools
 MINER_IMG - Image d'accès à la sortie des soft de mining
 MHCONF_IMG - Image du menu pour accéder à la configuration de Miner Helper
 CLOSE_IMG - Image sur laquelle on click pour quitter Miner Helper
+
+Image affichées sur la page de configuration (en haut à droite du menu)
+
+CONF_BASE   - Image pour la configuration de base de Miner Helper
+CONF_RC      - Image pour configurer le contrôle à distance 
+CONF_SCPT     - Image pour la configuration des scripts
+CONF_PLUG     - Image pour la configuration des plugins
+CONF_ADV      - Image pour la configuration avancée de Miner Helper
 ```
 
 NOTE: En plus des couleurs hexadécimal il est aussi possible d'utilisé le mot "transparent", afin qu'il n'y ait pas de couleur de fond mais à la place gérer une transparence.
