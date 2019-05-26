@@ -1,3 +1,6 @@
+**!!!! Cette page n'est plus à jour depuis plusieurs versions !!!!**
+<br/><br/>
+
 **Sur cette page vous trouverez la liste complète des fonctions** _(Listée sur la version 2.4.6b)_
 <br/>
 
