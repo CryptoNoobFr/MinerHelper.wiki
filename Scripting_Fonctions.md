@@ -1,6 +1,3 @@
-**!!!! Cette page n'est plus à jour depuis plusieurs versions !!!!**
-<br/><br/>
-
 **Sur cette page vous trouverez la liste complète des fonctions** _(Listée sur la version 2.4.6b)_
 <br/>
 
@@ -22,6 +19,7 @@ getHour()			- Renvoie l'heure actuelle
 getMinute()			- Renvoie les minutes actuelles
 getSecond()			- Renvoie les secondes actuelles
 
+getIdleTime()		- Renvoie le temps (en secondes) d'inactivité de l'utilisateur
 
 getGPUType()		- Renvoie le type de GPU (AMD,NVIDIA ou BOTH) utiliser par l'utilisateur
 
@@ -70,8 +68,11 @@ createWallet()		- Permet de créer un nouveau wallet prend les argumens suivant:
 					Renvoie True si la création du wallet réussi et False le cas échéant
 
 getWalletList()		- Renvoie la liste des wallets de l'utilisateur
-startMining()		- Permet de démarrer un mining, prend en paramètre le nom du wallet à utiliser
+startWallet()		- Permet de démarrer un mining, prend en paramètre le nom du wallet à utiliser
+startMining()		- Permet de démarrer un mining en prenant en paramètre: adresse de wallet, protocole de pool, adresse + port de pool, miner, algo
 stopMining()		- Arrête le mining en cours (si un mining est en cours)
+isMining()			- Renvoie True si un minage est en cours ou False dans le cas contraire
+
 
 
 getCoinDiff()		- Permet d'obtenir la difficulté d'un coin, prend une adresse de pool et un coin en paramètre [Nécessite un pool compatible (yiimp avec explorateurs de blocks), ex: onepool.fr]
@@ -84,5 +85,4 @@ autoSwitch()		- Cette fonction vas vérifier les difficulté des coins ajouté a
 pop()				- Permet d'afficher un message à l'écran, prend en paramètre le message à afficher
 popYesNo()			- Permet d'afficher un message à l'écran avec un bouton "Yes" et un bouton "No", prend en paramètre le message, renvoie true pour "yes" et false pour "no"
 popAsk()			- Permet d'afficher un message à l'écran et demande une info à l'utilisateur, prend en paramètre le message, renvoie l'info renseigner par l'utilisateur (string)
-
 ```
