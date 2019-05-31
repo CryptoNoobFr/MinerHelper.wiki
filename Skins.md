@@ -24,6 +24,7 @@ CONF_RC=rc.png
 CONF_SCPT=scripts.png
 CONF_PLUG=plugins.png
 CONF_ADV=advanced.png
+CONF_BENCH=benchmark.png
 ```
 
 Pour créer un skin il faut aller dans le répertoire skins/ de MinerHelper, créer un nouveau dossier du nom du futur skin, par exemple "monskin", dans ce nouveau dossier créer un fichier du nom du futur skin donc ici pour l'exemple ça sera "monskin.txt" et dans ce fichier y mettre les mêmes informations que l'on trouve dans le skin par défaut.
@@ -55,6 +56,7 @@ CONF_RC      - Image pour configurer le contrôle à distance
 CONF_SCPT     - Image pour la configuration des scripts
 CONF_PLUG     - Image pour la configuration des plugins
 CONF_ADV      - Image pour la configuration avancée de Miner Helper
+CONF_BENCH    - Image pour aller sur la page des benchmark
 ```
 
 NOTE: En plus des couleurs hexadécimal il est aussi possible d'utilisé le mot "transparent", afin qu'il n'y ait pas de couleur de fond mais à la place gérer une transparence.
