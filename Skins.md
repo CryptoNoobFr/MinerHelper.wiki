@@ -14,6 +14,7 @@ MINERBACK=#000000
 MINERTEXT=#FFFFFF
 TITLECOLOR=#FFFFFF
 HELPCOLOR=#3b788a
+LINKCOLOR=#00FF00
 MININGCONF_IMG=mining_config.png
 POOLLIST_IMG=pool2.png
 MINER_IMG=miner_output.png
@@ -42,6 +43,7 @@ MINERBACK - C'est la couleur de fond de là où sont affiché les infos lors du 
 MINERTEXT - C'est la couleur d'écriture pour les infos de minage
 TITLECOLOR - La couleur d'écriture du nom de l'application
 HELPCOLOR - C'est la couleur d'écriture du texte d'aide
+LINKCOLOR - Correspond à la couleur des liens
 
 MININGCONF_IMG - Il s'agit de l'image de menu permettant d'accéder à la configuration de minage
 POOLLIST_IMG - Image d'accès à la liste des pools
