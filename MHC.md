@@ -1,4 +1,4 @@
-MHC est simplement l'acronyme de "Miner Helper Community" qui est un "élément" qui a été ajouté à Miner Helper à la version 4.5.2b
+MHC est simplement l'acronyme de **Miner Helper Community** qui est un "élément" qui a été ajouté à Miner Helper à la version 4.5.2b
 
 La MHC permet pour le moment de partager et de ré-importer vos benchmark à partir de Miner Helper, vous pouvez consulter les benchmark des autres utilisateurs utilisant la MHC sur cette page: http://minerhelper.cryptonoob.fr/community/benchmark.php
 
