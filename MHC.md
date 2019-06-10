@@ -4,4 +4,4 @@ La MHC permet pour le moment de partager et de ré-importer vos benchmark à par
 
 Pour l'instant la MHC est encore au stade alpha, et n'est donc pas encore complète en ce qui concerne le site (http://minerhelper.cryptonoob.fr/community/), mais cela viendra au fur et à mesure.
 
-De même qu'au sein de Miner Helper d'autre fonctionnalité lié à la MHC se verront être ajoutées par la suite. 
+De même qu'au sein de Miner Helper d'autre fonctionnalité lié à la MHC se verront possiblement être ajoutées par la suite. 
