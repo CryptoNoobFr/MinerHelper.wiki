@@ -1,3 +1,5 @@
+# **CETTE DOCUMENTATION N'EST (pour le moment) PLUS A JOUR !**
+
 Voici la procédure pour créer une traduction pour Miner Helper
 --
 
