@@ -1,3 +1,6 @@
+# **CETTE DOCUMENTATION N'EST PLUS A JOUR !!**
+
+
 Depuis la version 1.9.0b et surtout 1.9.1b de MinerHelper vous avez la possibilité de prendre le contrôle à distance de ce dernier via un simple navigateur web.
 
 Pour se faire vous devez allez dans l'onglet "Configuration" de MinerHelper:
